@@ -47,3 +47,7 @@ data/embeddings/
 *.parquet
 *.sqlite3
 *.db
+
+# Week 12
+data/processed_v2/
+data/processed_v2_800/

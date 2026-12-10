@@ -119,6 +119,19 @@
 
 ---
 
+### Week 13: API Key Setup Check
+
+- **我請 AI 幫忙做什麼**：協助安裝 `openai`、`python-dotenv`，檢查 `.env` 的位置與 `.gitignore` 設定，執行 `13_api_check.ipynb` 並撰寫反思。（API key 由我自己在 console.groq.com 建立、自己寫進 `.env`，沒有貼給 AI。）
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+  幫我完成檔案內的內容，第一步驟創建API已經事先完成。
+  ```
+- **AI 的答案第一次就能用嗎？** [x] 能　[ ] 不能，我改了 ___
+- **我怎麼確認 AI 的答案是對的** (測試、斷言、看輸出、查文件)：notebook 的 ✅ 全部出現；`git check-ignore .env` 確認 `.env` 被忽略、`git status` 沒有出現 `.env`；`week13_api_check.json` 裡沒有 API key。拿模型的回答對照校規：停修 2 科答對，心理健康假答成 30 天（校規是 7 天）。
+- **下次我會怎麼做**：建立 `.env` 時先確認是存在專案根目錄（我一開始存到上一層資料夾），存檔後用 `git status` 再檢查一次。
+
+---
+
 ## Week __：（本週主題）
 
 - **我請 AI 幫忙做什麼**：___

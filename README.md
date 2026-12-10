@@ -71,3 +71,10 @@
 - [x] **自己出題**：2 題，看 A、B、D 的排名
 - [x] (選做) 改一個設定再比較一次
 ```
+---
+### Week 13: API Check
+- [x] 所有 ✅ 都出現，notebook **保留輸出**並存檔
+- [x] 反思已作答
+- [x] `AI_USAGE.md` 新增 **Week 13** 段落
+- [x] `git status`：**不應該出現 `.env`**
+- [x] commit & push，並打開 GitHub 網頁確認

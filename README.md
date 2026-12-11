@@ -78,3 +78,14 @@
 - [x] `AI_USAGE.md` 新增 **Week 13** 段落
 - [x] `git status`：**不應該出現 `.env`**
 - [x] commit & push，並打開 GitHub 網頁確認
+---
+### Week 14: RAG Pipeline
+- [x] **檢索 R**：retrieve，用第 12 週的索引（策略 D）取前 5 名
+- [x] **組合提示 A**：build_prompt，只送中文 embed_text
+- [x] **生成 G**：Groq openai/gpt-oss-120b，引用條號、找不到就說找不到
+- [x] **11 題測試**：答對 5 / 8，校規沒有時說找不到 3 / 3
+- [x] **自己出 3 題並親自查證**
+- [x] （自學，12/27 前）Streamlit 網頁介面 app/app.py
+  - 執行方式（專案根目錄，確認有 `(.venv)`）：`pip install streamlit`，然後 `streamlit run app/app.py`
+  - 我的修改：側邊欄加上學號、3 個範例問題按鈕（按下直接查詢）、滑桿調整取前幾名條文（1–10）
+  - 截圖：`app/screenshot.png`

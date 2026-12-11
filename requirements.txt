@@ -22,3 +22,4 @@ rank_bm25
 jieba
 openai
 python-dotenv
+streamlit
